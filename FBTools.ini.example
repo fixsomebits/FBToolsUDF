@@ -1,0 +1,32 @@
+; Sample configuration for _FSBFB_OpenFromIni() and the demo (FBToolsUDF_Demo.au3)
+; Copy to FBTools.ini and adjust. CAUTION: the password is stored in plain text - protect the file!
+; Several boxes: create further sections and use _FSBFB_OpenFromIni($sIni, "SectionName").
+
+[Box]
+; host name or IP (without http://)
+host=fritz.box
+; user name (empty = most recently logged-in user of the box). For scripts, best create a dedicated
+; FRITZ!Box user with only the rights needed (System > FRITZ!Box Users).
+username=
+password=
+; web interface via HTTPS (1) or HTTP (0), webport empty = 443 or 80 (for remote access enter the MyFRITZ! port)
+https=0
+webport=
+; TR-064 via HTTPS (port is determined via GetSecurityPort): 1 = yes
+tr064tls=0
+; ignore certificate errors (the FRITZ!Box uses a self-signed certificate): 1 = yes
+ignorecert=1
+; time limit per request in ms
+timeout=15000
+; TR-064 authentication: 0 = content level authentication (default), 1 = HTTP digest
+tr064auth=0
+
+[Box2]
+host=192.168.188.1
+username=script
+password=
+
+[Log]
+; 0 = error, 1 = info, 2 = verbose, 3 = debug (debug contains SIDs and responses of the box)
+loglevel=1
+logfile=

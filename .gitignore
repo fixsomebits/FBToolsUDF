@@ -1,0 +1,13 @@
+# Echte Konfiguration enthält Kennwörter - nur die Beispieldatei gehört ins Repository
+FBTools.ini
+_FB_Tools.ini
+*.log
+*.exe
+*.export
+tests/__pycache__/
+# files created by the examples (may contain personal data or backups)
+examples/*.ini
+examples/*.csv
+examples/*.html
+examples/Backup/
+examples/TAM/

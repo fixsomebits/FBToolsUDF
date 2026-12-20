@@ -1,0 +1,6 @@
+* text=auto
+*.au3 text eol=crlf
+*.ini text eol=crlf
+*.example text eol=crlf
+*.md text
+*.py text eol=lf

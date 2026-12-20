@@ -1,0 +1,94 @@
+FixSomeBits FBToolsUDF
+FRITZ!Box control for AutoIt
+Copyright (C) 2026 Markus Debus
+https://github.com/fixsomebits/FBToolsUDF
+
+fixsomebits is a private, non-commercial hobby project.
+Website: https://www.fixsomebits.net  -  Contact: info@fixsomebits.net
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version (GPL-3.0-or-later).
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License (file LICENSE) for more details.
+
+--------------------------------------------------------------------------
+Additional terms under section 7 of the GNU GPL version 3
+--------------------------------------------------------------------------
+
+1. Attribution - section 7(b)
+   If you convey this program or a work based on it, you must
+   a) keep the copyright notices, the SPDX lines in the source files and
+      this NOTICE file, and
+   b) show the following attribution in the Appropriate Legal Notices of
+      the work (for example in its About dialog) or, if the work has no
+      interactive user interface, in the documentation that accompanies it:
+
+          Includes / based on FixSomeBits FBToolsUDF by Markus Debus
+          https://github.com/fixsomebits/FBToolsUDF
+
+2. Modified versions - section 7(c)
+   Modified versions must be marked as changed and must not be presented
+   as the original FBToolsUDF.
+
+--------------------------------------------------------------------------
+Additional permissions under section 7 of the GNU GPL version 3
+--------------------------------------------------------------------------
+
+3. AutoIt runtime
+   If you modify this program, or any covered work, by linking or
+   combining it with the AutoIt runtime (AutoIt3 interpreter) and the
+   AutoIt standard include files (or modified versions of them), which are
+   distributed under the AutoIt license, the licensors of this program
+   grant you additional permission to convey the resulting work.
+   Corresponding Source for a non-source form of such a combination shall
+   not include the source code of the parts of AutoIt used.
+
+4. Use as a library (UDF exception)
+   You may include this UDF (#include) in your own scripts and convey the
+   resulting programs, in source or compiled form, under terms of your
+   choice, regardless of the license of those programs, provided that
+   a) the files of this UDF are conveyed unmodified or - if you modified
+      them - the modified UDF files are conveyed under GPL-3.0-or-later
+      with these additional terms, including their source code, and
+   b) the attribution from term 1 b) is shown in the About dialog of your
+      program or, if it has none, in the documentation that accompanies it.
+   A script that only uses the functions of this UDF is not considered a
+   work based on the UDF for the purpose of this permission. Changes to
+   the UDF files themselves always stay under GPL-3.0-or-later.
+
+--------------------------------------------------------------------------
+Disclaimer / Haftungsausschluss
+--------------------------------------------------------------------------
+
+(EN) This software is provided free of charge as a private, non-commercial
+project, WITHOUT ANY WARRANTY. Use it at your own risk and keep backups.
+Liability is limited to intent and gross negligence as far as the law
+allows; mandatory statutory liability remains unaffected. Sections 15 to 17
+of the GNU GPL v3 apply in addition.
+
+(DE) Diese Software wird unentgeltlich als privates, nicht-kommerzielles
+Projekt bereitgestellt, ohne Gewähr für Fehlerfreiheit, Eignung für einen
+bestimmten Zweck oder ununterbrochenen Betrieb. Die Nutzung erfolgt auf
+eigenes Risiko; legen Sie vor dem Einsatz Datensicherungen an. Der Autor
+haftet nur für Vorsatz und grobe Fahrlässigkeit (§§ 521, 523, 524 BGB);
+zwingende gesetzliche Haftung bleibt unberührt. Ergänzend gelten die
+Abschnitte 15 bis 17 der GNU GPL v3.
+
+--------------------------------------------------------------------------
+Origin and acknowledgements:
+
+  - FBToolsUDF is the successor of my earlier UDF "_FB_Tools" (2012-2015,
+    https://www.autoitscript.com/forum/topic/138989-fb-tools-manage-your-fritzbox-from-autoit/).
+    The functions in the "Legacy" section of _FB_Tools.au3 are taken over unchanged from it.
+  - Login procedure according to "Technical Note - Session ID" by FRITZ! GmbH (formerly AVM).
+  - TR-064, AHA HTTP and Smart Home REST interfaces according to the documents at
+    https://fritz.com/schnittstellen (FRITZ! GmbH).
+  - Ideas for unofficial web interface calls from FritzBoxShell (jhubig) and fritzconnection (kbr).
+
+FRITZ!, FRITZ!Box and FRITZ!OS are trademarks of FRITZ! GmbH. This project is not affiliated
+with FRITZ! GmbH.
