@@ -125,6 +125,15 @@ Values that do not change at runtime (type of internet connection, guest WLAN nu
 
 Table results (lists) contain the column names in row 0; single queries return 2D arrays `[Name][Value]`, to be read with `_FSBFB_GetValue()`.
 
+## Examples
+
+The folder `examples/` contains eleven ready-to-use scripts – from a guest WLAN timer, caller popup, new device alert and nightly config backup to the tribute to the FRITZ!Box easter egg "Kein Bier vor 4". Descriptions, configuration and more screenshots: [`examples/README.md`](examples/README.md).
+
+<p>
+<img src="examples/screenshots/nobeer_before.png" alt="FBNoBeerBefore4" width="400">
+<img src="examples/screenshots/statusreport.png" alt="FBStatusReport" width="400">
+</p>
+
 ## Migrating from _FB_Tools
 
 Old scripts: put the three `_FB_Tools*.au3` of this project together with `FBToolsUDF.au3` into the existing include folder (replacing the old files). The old `_FB_Tools.ini` is still read. `WinHttp.au3` is no longer needed.

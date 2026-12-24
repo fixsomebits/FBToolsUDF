@@ -16,6 +16,28 @@ Ready-to-use scripts that show what FBToolsUDF can do – some useful, some just
 | `FBNoBeerBefore4.au3` | Tribute to the famous FRITZ!Box easter egg `#96*6*` ("Kein Bier vor 4" / "Bier holen"): countdown to 16:00 by the box clock, tries the easter egg on a phone, flashes a lamp at 4 and switches the beer fridge on in time | TR-064 time/click to dial, AHA |
 | `FBComingHome.au3` | Scenes "home" (radiators to comfort + boost, lamps on, wake the PC) and "leave" (economy temperature, everything off, guest WLAN off) | AHA, TR-064 WOL/WLAN |
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="screenshots/nobeer_before.png" alt="FBNoBeerBefore4 before 16:00" width="400"><br><code>FBNoBeerBefore4</code> before 16:00 …</td>
+<td align="center"><img src="screenshots/nobeer_after.png" alt="FBNoBeerBefore4 from 16:00" width="400"><br>… and from 16:00</td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/guestwlan.png" alt="FBGuestWLANTimer" width="400"><br><code>FBGuestWLANTimer</code> – guest WLAN for the party</td>
+<td align="center"><img src="screenshots/statusreport.png" alt="FBStatusReport" width="400"><br><code>FBStatusReport</code> – HTML status page</td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/bedtime.png" alt="FBBedtime" width="320"><br><code>FBBedtime</code> – internet off for selected devices</td>
+<td align="center"><img src="screenshots/findmyhandset.png" alt="FBFindMyHandset" width="280"><br><code>FBFindMyHandset</code> – let the lost handset ring</td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="screenshots/newdevice.png" alt="FBNewDeviceAlert" width="300"><br><code>FBNewDeviceAlert</code> – unknown device in the home network</td>
+</tr>
+</table>
+
+The screenshots were taken with the FRITZ!Box simulator from `tests/` (names, numbers and passwords are sample data).
+
 ## Configuration
 
 The examples look for their configuration in this order:
